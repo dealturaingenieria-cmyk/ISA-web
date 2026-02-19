@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISA - Ingeniería y Seguridad de Altura | Soluciones Seguras para Alturas Extremas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --azul-marino: #003366;
+            --naranja-seguridad: #f37021;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px;
+            border-radius: 50px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover { 
+            transform: scale(1.1); 
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 font-sans">
+
+<!-- Botón Flotante de WhatsApp -->
+<a href="https://wa.me/573204726313?text=Hola%20ISA,%20necesito%20una%20cotización%20técnica%20para%20soluciones%20de%20seguridad%20en%20alturas" 
+   class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp text-2xl"></i>
+    <span class="hidden md:inline">Consultoría Técnica</span>
+</a>
+
+<!-- Header -->
+<nav class="bg-white border-b-2 border-slate-100 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <img src="img/logo-ISA-.jpeg" alt="ISA Logo" class="h-16 md:h-20">
+        <div class="hidden lg:flex items-center space-x-10 text-xs font-black uppercase tracking-widest text-[#003366]">
+            <a href="#perfil" class="hover:text-[#f37021] transition">Perfil Técnico</a>
+            <a href="#ingenieria" class="hover:text-[#f37021] transition">Ingeniería</a>
+            <a href="#proyectos" class="hover:text-[#f37021] transition">Proyectos</a>
+            <a href="#normatividad" class="hover:text-[#f37021] transition">Normatividad</a>
+            <a href="#marcas" class="hover:text-[#f37021] transition">Marcas</a>
+            <a href="#contacto" class="bg-[#003366] text-white px-6 py-2 rounded-sm hover:bg-[#f37021] transition">Contacto Directo</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="relative h-[80vh] flex items-center text-white overflow-hidden">
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover" poster="img/plataforma-irata3.jpeg">
+        <source src="img/video-tea.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-[#003366]/80"></div>
+    <div class="relative z-10 px-6 max-w-5xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-black uppercase leading-none mb-6">
+            Soluciones Seguras <br><span class="text-[#f37021]">para Alturas Extremas</span>
+        </h1>
+        <p class="text-xl md:text-2xl font-light max-w-3xl mb-10 border-l-4 border-[#f37021] pl-6 leading-relaxed">
+            Especialistas en acceso por cuerdas IRATA Nivel 3. Instalación y certificación de sistemas contra caídas bajo estándares internacionales de ingeniería.
+        </p>
+        <div class="flex flex-wrap gap-5">
+            <a href="#perfil" class="bg-[#f37021] px-8 py-4 font-bold uppercase hover:bg-orange-700 transition shadow-lg">
+                Ver Perfil Técnico
+            </a>
+            <div class="flex items-center gap-3 text-sm font-bold opacity-80 uppercase tracking-tighter">
+                <i class="fas fa-shield-alt text-2xl text-[#f37021]"></i>
+                Operaciones 100% Seguras
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Sección Perfil Técnico (Brochure Integrado) -->
+<section id="perfil" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black text-[#003366] uppercase">Perfil Técnico Corporativo</h2>
+            <div class="h-2 w-20 bg-[#f37021] mx-auto mt-4"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-16">
+            <div>
+                <h3 class="text-2xl font-bold text-[#003366] mb-6">1. Perfil Corporativo</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    ISA Ingeniería y Seguridad de Altura es una organización líder en la gestión de riesgos críticos y acceso por cuerdas. Nuestra operación se fundamenta en la Ingeniería de Precisión, garantizando que cada intervención en altura cumpla con los estándares de seguridad más rigurosos del mundo.
+                </p>
+                <p class="text-[#f37021] font-bold italic border-l-4 border-[#f37021] pl-4">
+                    Diferenciador Clave: Contamos con supervisión directa de especialistas IRATA Nivel 3, garantizando autonomía total en rescate y maniobras de alta complejidad.
+                </p>
+                
+                <h3 class="text-2xl font-bold text-[#003366] mt-10 mb-6">2. Portafolio de Servicios Técnicos</h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="font-bold text-[#003366]">A. Instalación y Certificación de Sistemas Anticaídas</h4>
+                        <p class="text-gray-600 mt-2">Diseñamos e implementamos soluciones permanentes y temporales bajo normatividad ANSI Z359 y Resolución 4272 de 2021:</p>
+                        <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                            <li>Puntos de Anclaje: Instalación de anclajes químicos y mecánicos con pruebas de extracción (Pull Test) certificadas.</li>
+                            <li>Líneas de Vida Horizontales y Verticales: Sistemas en acero inoxidable y cable galvanizado.</li>
+                            <li>Memorias de Cálculo: Documentación técnica avalada por ingeniería estructural.</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-[#003366]">B. Acceso por Cuerdas y Trabajo en Altura Crítica</h4>
+                        <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                            <li>Mantenimiento industrial en silos, chimeneas y torres.</li>
+                            <li>Limpieza técnica y pintura de estructuras de gran altura.</li>
+                            <li>Inspección no destructiva de estructuras.</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-[#003366]">C. Inspección y Recertificación Anual</h4>
+                        <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                            <li>Dictamen de conformidad según norma nacional e internacional.</li>
+                            <li>Mantenimiento preventivo de dispositivos de anclaje.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-2xl font-bold text-[#003366] mb-6">3. Marco Normativo y Legal</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Nuestras operaciones aseguran el blindaje jurídico de su empresa mediante el cumplimiento estricto de:
+                </p>
+                <table class="w-full bg-white shadow-sm border border-gray-200 mb-8">
+                    <thead class="bg-[#003366] text-white">
+                        <tr>
+                            <th class="p-3 text-left font-bold text-sm">Región</th>
+                            <th class="p-3 text-left font-bold text-sm">Norma</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200">
+                            <td class="p-3 font-semibold">Nacional (Colombia)</td>
+                            <td class="p-3 text-sm">Resolución 4272 de 2021</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="p-3 font-semibold">Estados Unidos</td>
+                            <td class="p-3 text-sm">ANSI/ASSP Z359, OSHA 1926.502</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Unión Europea</td>
+                            <td class="p-3 text-sm">EN 795, EN 353-1/2</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h3 class="text-2xl font-bold text-[#003366] mb-6">4. Equipamiento y Marcas Certificadas</h3>
+                <p class="text-gray-700 mb-4">Solo trabajamos con tecnología de punta homologada para uso industrial pesado:</p>
+                <div class="grid grid-cols-2 gap-2 text-gray-600 mb-6">
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> Petzl</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> 3M</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> Falltech</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> DBI Sala</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> Protekta</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> Kaya Safety</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check text-[#f37021]"></i> Longydes</div>
+                </div>
+                
+                <h3 class="text-2xl font-bold text-[#003366] mb-6">5. Contacto Técnico</h3>
+                <ul class="text-gray-700 space-y-2 mb-8">
+                    <li><i class="fas fa-phone text-[#f37021] mr-2"></i> +57 320 4726313</li>
+                    <li><i class="fas fa-phone text-[#f37021] mr-2"></i> +57 350 3340545</li>
+                    <li><i class="fas fa-envelope text-[#f37021] mr-2"></i> dealturaingenieria@gmail.com</li>
+                </ul>
+                
+                <a href="#contacto" class="inline-block bg-[#f37021] text-white px-8 py-4 font-bold uppercase hover:bg-orange-700 transition w-full text-center">
+                    Solicitar Brochure PDF
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Ingeniería -->
+<section id="ingenieria" class="py-24 max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+        <h2 class="text-4xl font-black text-[#003366] uppercase">Servicios de Ingeniería</h2>
+        <div class="h-2 w-20 bg-[#f37021] mx-auto mt-4"></div>
+        <p class="text-gray-700 mt-6 max-w-4xl mx-auto leading-relaxed">
+            En ISA, no solo ejecutamos trabajos en altura; diseñamos sistemas de ingeniería que garantizan la integridad de la vida humana en los entornos más hostiles. Nuestra capacidad operativa está respaldada por la certificación IRATA Nivel 3.
+        </p>
+    </div>
+    
+    <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 border-2 border-slate-100 hover:border-[#f37021] transition-all group shadow-lg">
+            <i class="fas fa-anchor text-4xl text-[#003366] mb-6 group-hover:scale-110 transition"></i>
+            <h3 class="text-xl font-bold mb-4 uppercase">Instalación Técnica</h3>
+            <p class="text-gray-600 text-sm">
+                Puntos de anclaje de alta resistencia con pruebas de carga in situ y certificación legal. Realizamos pruebas de extracción (Pull Test) y entregamos memorias de cálculo firmadas por ingenieros.
+            </p>
+        </div>
+        
+        <div class="p-8 border-2 border-slate-100 hover:border-[#f37021] transition-all group shadow-lg">
+            <i class="fas fa-infinity text-4xl text-[#003366] mb-6 group-hover:scale-110 transition"></i>
+            <h3 class="text-xl font-bold mb-4 uppercase">Certificación de Sistemas</h3>
+            <p class="text-gray-600 text-sm">
+                Inspección anual de líneas de vida existentes bajo estrictos protocolos de seguridad industrial. Evaluación estructural previa a la instalación.
+            </p>
+        </div>
+        
+        <div class="p-8 border-2 border-slate-100 hover:border-[#f37021] transition-all group shadow-lg">
+            <i class="fas fa-file-contract text-4xl text-[#003366] mb-6 group-hover:scale-110 transition"></i>
+            <h3 class="text-xl font-bold mb-4 uppercase">Consultoría HSE</h3>
+            <p class="text-gray-600 text-sm">
+                Asesoría en procedimientos de trabajo seguro en altura y rescate industrial. Cumplimiento total de normativa de seguridad nacional e internacional.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Proyectos Ejecutados -->
+<section id="proyectos" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black text-[#003366] uppercase">Proyectos Ejecutados</h2>
+            <div class="h-2 w-20 bg-[#f37021] mx-auto mt-4"></div>
+            <p class="text-gray-700 mt-6 max-w-3xl mx-auto">
+                Experiencia comprobada en los sectores más exigentes de la industria
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/plataforma-irata3.jpeg" alt="Plataforma IRATA" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Plataforma Offshore</h3>
+                    <p class="text-sm">Certificación IRATA Nivel 3</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/tea-guajira-completa.jpeg" alt="TEA Guajira" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">TEA Guajira</h3>
+                    <p class="text-sm">Mantenimiento en altura</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/chimenea-barranquilla.jpeg" alt="Chimenea Industrial" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Chimenea Industrial</h3>
+                    <p class="text-sm">Barranquilla</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/eolico.jpeg" alt="Sector Eólico" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Sector Eólico</h3>
+                    <p class="text-sm">Energía renovable</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/espacios-confinados-.jpeg" alt="Espacios Confinados" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Espacios Confinados</h3>
+                    <p class="text-sm">Protocolos de seguridad</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/domo-barranquilla.jpeg" alt="Domo Industrial" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Domo Industrial</h3>
+                    <p class="text-sm">Barranquilla</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/linea-de-vida-.jpeg" alt="Línea de Vida" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Línea de Vida</h3>
+                    <p class="text-sm">Instalación certificada</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/proyecto-chile.jpeg" alt="Proyecto Chile" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Proyecto Internacional</h3>
+                    <p class="text-sm">Chile</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/cementera-cemex.jpeg" alt="Cementera CEMEX" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Cementera CEMEX</h3>
+                    <p class="text-sm">Sector industrial</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/plataforma-guajira-.jpeg" alt="Plataforma Guajira" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Plataforma Guajira</h3>
+                    <p class="text-sm">Sector offshore</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/domo-ultracen.jpeg" alt="Domo Ultracen" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Domo Ultracen</h3>
+                    <p class="text-sm">Mantenimiento industrial</p>
+                </div>
+            </div>
+            
+            <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                <img src="img/limpieza-vidrios.jpeg" alt="Limpieza de Vidrios" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent opacity-70"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-bold text-lg">Limpieza de Fachadas</h3>
+                    <p class="text-sm">Acceso por cuerdas</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Normatividad -->
+<section id="normatividad" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl font-black text-[#003366] uppercase mb-6">Cumplimiento Normativo Riguroso</h2>
+                <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                    En ISA, todos nuestros procedimientos de instalación y certificación están estrictamente alineados con la legislación vigente, asegurando validez jurídica y técnica en sus auditorías de seguridad.
+                </p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-50 p-4 shadow-sm border-l-4 border-[#003366]">
+                        <span class="font-black text-[#003366]">NACIONAL</span>
+                        <p class="text-sm text-gray-500">Resolución 4272 de 2021 (Colombia)</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 shadow-sm border-l-4 border-[#003366]">
+                        <span class="font-black text-[#003366]">ANSI / ASSE</span>
+                        <p class="text-sm text-gray-500">Z359.1 (Sistemas anticaídas)</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 shadow-sm border-l-4 border-[#003366]">
+                        <span class="font-black text-[#003366]">EN (EUROPA)</span>
+                        <p class="text-sm text-gray-500">EN 795 / EN 353-1 (Líneas de vida)</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 shadow-sm border-l-4 border-[#003366]">
+                        <span class="font-black text-[#003366]">OSHA</span>
+                        <p class="text-sm text-gray-500">1926.502 (Protección contra caídas)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-[#003366] text-white p-10 rounded-lg shadow-2xl">
+                <i class="fas fa-certificate text-6xl text-[#f37021] mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Certificación IRATA Nivel 3</h3>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    La certificación más exigente del mundo en acceso por cuerdas. Nuestros especialistas están capacitados para ejecutar rescates autónomos y supervisar operaciones de máxima complejidad.
+                </p>
+                <ul class="space-y-2 text-sm">
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#f37021]"></i>
+                        Autonomía total en rescate vertical
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#f37021]"></i>
+                        Supervisión de equipos en altura
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#f37021]"></i>
+                        Maniobras de alta complejidad
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#f37021]"></i>
+                        Reconocimiento internacional
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Marcas Aliadas -->
+<section id="marcas" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-black text-[#003366] uppercase mb-6">Marcas Certificadas</h2>
+        <div class="h-2 w-20 bg-[#f37021] mx-auto mb-8"></div>
+        <p class="text-gray-700 mb-12 max-w-3xl mx-auto">
+            Trabajamos exclusivamente con equipamiento de las marcas más reconocidas a nivel mundial, garantizando la máxima seguridad y durabilidad en cada operación.
+        </p>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-8 items-center">
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">Petzl</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">3M</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">Falltech</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">DBI Sala</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">Protekta</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">Kaya Safety</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-lg transition">
+                <p class="font-bold text-[#003366]">Longydes</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Contacto -->
+<section id="contacto" class="py-24 bg-[#003366] text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-black mb-6 uppercase">Contacto Directo</h2>
+        <div class="h-2 w-20 bg-[#f37021] mx-auto mb-8"></div>
+        <p class="text-xl mb-12 text-gray-300">
+            Solicita una cotización técnica o asesoría especializada para tu proyecto
+        </p>
+        
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white/10 p-8 rounded-lg backdrop-blur">
+                <i class="fas fa-phone text-4xl text-[#f37021] mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Teléfonos</h3>
+                <a href="tel:+573204726313" class="text-gray-300 hover:text-[#f37021] transition block">
+                    +57 320 4726313
+                </a>
+                <a href="tel:+573503340545" class="text-gray-300 hover:text-[#f37021] transition block mt-2">
+                    +57 350 3340545
+                </a>
+            </div>
+            
+            <div class="bg-white/10 p-8 rounded-lg backdrop-blur">
+                <i class="fas fa-envelope text-4xl text-[#f37021] mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Email</h3>
+                <a href="mailto:dealturaingenieria@gmail.com" class="text-gray-300 hover:text-[#f37021] transition">
+                    dealturaingenieria@gmail.com
+                </a>
+            </div>
+            
+            <div class="bg-white/10 p-8 rounded-lg backdrop-blur">
+                <i class="fab fa-whatsapp text-4xl text-[#f37021] mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">WhatsApp</h3>
+                <a href="https://wa.me/573204726313" target="_blank" class="text-gray-300 hover:text-[#f37021] transition">
+                    Consultoría Técnica
+                </a>
+            </div>
+        </div>
+        
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="mailto:dealturaingenieria@gmail.com" class="bg-[#f37021] hover:bg-orange-700 px-8 py-4 font-bold uppercase transition shadow-lg">
+                Enviar Correo
+            </a>
+            <a href="https://wa.me/573204726313?text=Hola%20ISA,%20necesito%20una%20cotización%20técnica" target="_blank" class="bg-[#25d366] hover:bg-green-600 px-8 py-4 font-bold uppercase transition shadow-lg">
+                <i class="fab fa-whatsapp mr-2"></i> Escribir por WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+            <div>
+                <img src="img/logo-ISA-.jpeg" alt="ISA Logo" class="h-16 mb-4">
+                <p class="text-sm leading-relaxed">
+                    Ingeniería y Seguridad de Altura. Especialistas en acceso por cuerdas y sistemas anticaídas certificados.
+                </p>
+            </div>
+            
+            <div>
+                <h3 class="font-bold text-white mb-4 uppercase">Servicios</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#ingenieria" class="hover:text-[#f37021] transition">Instalación de Sistemas Anticaídas</a></li>
+                    <li><a href="#ingenieria" class="hover:text-[#f37021] transition">Acceso por Cuerdas IRATA</a></li>
+                    <li><a href="#ingenieria" class="hover:text-[#f37021] transition">Certificación y Recertificación</a></li>
+                    <li><a href="#ingenieria" class="hover:text-[#f37021] transition">Consultoría HSE</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="font-bold text-white mb-4 uppercase">Contacto</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fas fa-phone text-[#f37021] mr-2"></i> +57 320 4726313</li>
+                    <li><i class="fas fa-phone text-[#f37021] mr-2"></i> +57 350 3340545</li>
+                    <li><i class="fas fa-envelope text-[#f37021] mr-2"></i> dealturaingenieria@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt text-[#f37021] mr-2"></i> Colombia</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-700 pt-8 text-center text-sm">
+            <p>© 2026 ISA Ingeniería y Seguridad de Altura. Todos los derechos reservados.</p>
+            <p class="mt-2 text-xs text-gray-500">Certificación IRATA Nivel 3 | Cumplimiento Normativo Internacional</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
